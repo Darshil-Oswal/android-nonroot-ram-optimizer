@@ -2,6 +2,7 @@
 
 **Fix Android lag, RAM starvation, ZRAM swap thrashing, and background app kills on 4GB–6GB RAM smartphones—with zero root, zero bootloader unlock, and 100% working UPI, Banking, & Google Play Integrity.**
 
+[![CI Tests](https://github.com/Darshil-Oswal/android-nonroot-ram-optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/Darshil-Oswal/android-nonroot-ram-optimizer/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero%20pip%20%2F%20Zero%20Node-2ea44f)](#path-1-local-web-dashboard-easiest--pc--usb-or-wireless-adb)
 [![Android 14–16](https://img.shields.io/badge/Android-14%20%E2%80%93%2016%20(Non--Root)-3DDC84?logo=android&logoColor=white)](#how-the-3-tier-oem-fallback-engine-works)
@@ -38,6 +39,15 @@ All measurements below were captured live over ADB on an **iQOO Z9x 5G (`I2219`,
 | **Origin Island (`:island`)** | **68–117 MB RSS** | **0 MB** *(toggled OFF in Settings)* | Eliminates SystemUI plugin RAM spikes |
 | **WhatsApp RAM Retention** | 52 MB *(constantly crushed)* | **115.8 MB – 144 MB** *(warm in RAM)* | Instant app switching with zero reload delay |
 | **Bloatware & Telemetry Neutralized** | 0 | **44+ packages** *(73-package Vivo/iQOO registry)* | `USER_RESTRICTED` OEM services starved via Tier 3 |
+
+---
+
+### Quick Clone
+
+```bash
+git clone https://github.com/Darshil-Oswal/android-nonroot-ram-optimizer.git
+cd android-nonroot-ram-optimizer
+```
 
 ---
 
@@ -194,16 +204,3 @@ python -m unittest discover -s tests -v
 ## License
 
 Released under the [MIT License](LICENSE).
-
----
-
-<details>
-<summary><strong>Maintainer Reference: Suggested GitHub Repository Name, Description & Topics</strong></summary>
-
-- **Repository Name:** `android-nonroot-ram-optimizer` *(or `vivo-iqoo-nonroot-optimizer`)*
-- **GitHub Description:**
-  `Non-root ADB & Shizuku performance optimizer for 4GB–6GB RAM Vivo & iQOO phones (OriginOS 6, Funtouch OS 14–16). Fixes lag, ZRAM swap thrashing & app kills with 3-tier fallback, 1-click rollback, and 100% working Play Integrity & UPI.`
-- **GitHub Topics (18):**
-  `android` `adb` `shizuku` `debloater` `vivo` `iqoo` `originos` `funtouchos` `non-root` `ram-optimizer` `zram` `android-performance` `bloatware-remover` `play-integrity` `4gb-ram` `python` `hyperos` `oneui`
-
-</details>
