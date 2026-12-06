@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+snapshots/
+platform-tools/
+bin/
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+antigravity_adb_optimizer_blueprint.md

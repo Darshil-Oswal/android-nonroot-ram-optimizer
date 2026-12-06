@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vivo & iQOO Non-Root Optimizer</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <h1>Vivo &amp; iQOO Non-Root Optimizer</h1>
+        <p class="subtitle">Zero-Bootloop • Play Integrity &amp; UPI Safe • OriginOS &amp; Funtouch OS</p>
+      </div>
+      <div class="topbar-actions">
+        <select id="deviceSelect" class="hidden" aria-label="Select ADB device"></select>
+        <span id="connBadge" class="badge badge-warn">Checking ADB...</span>
+        <button id="refreshBtn" class="btn btn-secondary">Refresh</button>
+        <button id="rebootBtn" class="btn btn-ghost">Reboot Phone</button>
+      </div>
+    </header>
+
+    <section class="grid-4" id="metricsGrid">
+      <div class="card stat-card">
+        <span class="label">Device</span>
+        <strong id="devModel">—</strong>
+        <span id="devOs" class="muted">Connect via USB/Wireless ADB</span>
+      </div>
+      <div class="card stat-card">
+        <span class="label">Official Free RAM</span>
+        <strong id="freeRam">—</strong>
+        <span id="freeRamMeta" class="muted">Target: &gt; 850 MB on 4GB</span>
+      </div>
+      <div class="card stat-card">
+        <span class="label">Swap / ZRAM Used</span>
+        <strong id="swapUsed">—</strong>
+        <span id="swapMeta" class="muted">Lower = less thrashing</span>
+      </div>
+      <div class="card stat-card">
+        <span class="label">Freezer &amp; Private DNS</span>
+        <strong id="freezerState">—</strong>
+        <span id="dnsState" class="muted">—</span>
+      </div>
+    </section>
+
+    <section id="deltaBanner" class="card delta-banner hidden">
+      <strong>Last Optimization Impact:</strong>
+      <span id="deltaText"></span>
+    </section>
+
+    <section class="card control-panel">
+      <div class="panel-header">
+        <div>
+          <h2>Optimization Profile</h2>
+          <p class="muted">Automatically snapshots your phone first so every change is 1-click reversible.</p>
+        </div>
+        <div class="export-group">
+          <a id="dlShizuku" class="btn btn-secondary" href="/api/export/shizuku?preset=balanced&format=sh">Export Shizuku .sh</a>
+          <a id="dlPs1" class="btn btn-secondary" href="/api/export/shizuku?preset=balanced&format=ps1">Export Windows .ps1</a>
+        </div>
+      </div>
+
+      <div class="preset-row">
+        <label class="preset-pill">
+          <input type="radio" name="preset" value="safe_light" />
+          <span><strong>Safe Light</strong><small>Zero-risk bloat &amp; telemetry only</small></span>
+        </label>
+        <label class="preset-pill active">
+          <input type="radio" name="preset" value="balanced" checked />
+          <span><strong>Balanced (Recommended)</strong><small>OEM bloat + Tier-3 chokes + 3P background limit</small></span>
+        </label>
+        <label class="preset-pill">
+          <input type="radio" name="preset" value="aggressive_4gb" />
+          <span><strong>Aggressive 4GB</strong><small>Balanced + disables Google App &amp; System Intelligence</small></span>
+        </label>
+      </div>
+
+      <div class="options-row">
+        <label class="chk"><input type="checkbox" id="opt3p" checked /> Tighten non-critical 3rd-party apps (UPI/WhatsApp/Banking whitelisted)</label>
+        <label class="chk"><input type="checkbox" id="optDns" checked /> Set Private DNS (<code>dns.adguard-dns.com</code>, auto-reverts if blocked)</label>
+        <label class="chk"><input type="checkbox" id="optAssist" /> Clear default Assistant / Voice Interactor</label>
+        <label class="chk"><input type="checkbox" id="optTrim" checked /> Trim system/app caches (<code>pm trim-caches 128G</code>)</label>
+      </div>
+
+      <div class="run-bar">
+        <button id="runSelectedBtn" class="btn btn-primary">Optimize Selected Packages</button>
+        <button id="runPresetBtn" class="btn btn-accent">Run Preset (1-Click / OTA Re-Apply)</button>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div class="card">
+        <div class="panel-header">
+          <h2>Vivo / iQOO Package Registry</h2>
+          <div class="filters">
+            <input id="searchBox" type="search" placeholder="Search package..." />
+            <select id="tierFilter">
+              <option value="ALL">All Tiers</option>
+              <option value="SAFE">SAFE</option>
+              <option value="OEM_LOCKED_CHOKE_ONLY">OEM LOCKED (Tier-3)</option>
+              <option value="CAUTION">CAUTION</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><input type="checkbox" id="selectAll" title="Select/deselect visible rows" /></th>
+                <th>Package</th>
+                <th>Tier</th>
+                <th>Status</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody id="pkgBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div class="card">
+          <h2>Live Execution Log</h2>
+          <pre id="logBox" class="log-box">Waiting for commands...</pre>
+        </div>
+
+        <div class="card">
+          <h2>Snapshots &amp; 1-Click Rollback</h2>
+          <div id="snapshotList" class="snapshot-list">No snapshots yet.</div>
+        </div>
+
+        <div class="card">
+          <h2>Manual Settings Checklist (Non-ADB)</h2>
+          <ul class="checklist">
+            <li><strong>Extended RAM / RAM Expansion → OFF:</strong> Eliminates UFS flash swap thrashing on 4GB–6GB models.</li>
+            <li><strong>Origin Island / Dynamic Capsule → OFF:</strong> Reclaims ~68–144 MB transient SystemUI plugin overhead.</li>
+            <li><strong>Gallery AI Search &amp; Jovi Suggestions → OFF:</strong> Stops background AI triggers without removing core packages.</li>
+            <li><strong>Banking Apps Note:</strong> You can safely turn <strong>Developer Options OFF</strong> anytime—all debloats, AppOps chokes, and Private DNS remain active across reboots.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

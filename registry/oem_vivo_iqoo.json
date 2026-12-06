@@ -1,0 +1,743 @@
+{
+  "schema_version": "1.0.0",
+  "oem": "vivo_iqoo",
+  "os_targets": [
+    "OriginOS 6",
+    "Funtouch OS 14",
+    "Funtouch OS 15",
+    "Funtouch OS 16"
+  ],
+  "verified_baseline_device": "iQOO Z9x 5G (I2219, 4GB RAM, Android 16, OriginOS 6)",
+  "packages": [
+    {
+      "package_name": "com.facebook.appmanager",
+      "label": "Meta App Manager",
+      "category": "Meta Preinstall Stub",
+      "typical_ram_mb": 287,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "None; Facebook app continues working normally via Google Play Store."
+    },
+    {
+      "package_name": "com.facebook.services",
+      "label": "Meta Services",
+      "category": "Meta Preinstall Stub",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "None."
+    },
+    {
+      "package_name": "com.facebook.system",
+      "label": "Meta App Installer",
+      "category": "Meta Preinstall Stub",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "None."
+    },
+    {
+      "package_name": "com.android.DeviceAsWebcam",
+      "label": "Device As Webcam",
+      "category": "System Utility Bloat",
+      "typical_ram_mb": 144,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes USB webcam mode when plugged into a PC."
+    },
+    {
+      "package_name": "com.vivo.weather",
+      "label": "Vivo Weather",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes stock Vivo Weather app."
+    },
+    {
+      "package_name": "com.vivo.widgetweather",
+      "label": "Vivo Weather Widget",
+      "category": "OEM Widget",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes stock weather home widget."
+    },
+    {
+      "package_name": "com.vivo.weather.provider",
+      "label": "Vivo Weather Provider",
+      "category": "OEM Locked Telemetry/Provider",
+      "typical_ram_mb": 56,
+      "safety_tier": "OEM_LOCKED_CHOKE_ONLY",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "tier3_choke",
+      "known_side_effects": "Stops background weather syncing; OriginOS 6 blocks uninstall with USER_RESTRICTED."
+    },
+    {
+      "package_name": "com.vivo.browser",
+      "label": "Vivo Browser",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes Vivo Browser (keep Chrome or another browser installed)."
+    },
+    {
+      "package_name": "com.vivo.browser.overlay",
+      "label": "Vivo Browser Overlay",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "None."
+    },
+    {
+      "package_name": "com.android.bbklog",
+      "label": "BBK Log Collector",
+      "category": "Telemetry",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Disables BBK background debug logging."
+    },
+    {
+      "package_name": "com.vivo.networkimprove",
+      "label": "Vivo Network Improve",
+      "category": "Telemetry",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Stops background network diagnostic telemetry; Wi-Fi/5G unaffected."
+    },
+    {
+      "package_name": "com.vivo.nps",
+      "label": "Vivo NPS Survey",
+      "category": "Telemetry",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes feedback survey popups."
+    },
+    {
+      "package_name": "com.vivo.nps.overlay",
+      "label": "Vivo NPS Overlay",
+      "category": "Telemetry",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "None."
+    },
+    {
+      "package_name": "com.vivo.Tips",
+      "label": "Vivo Tips",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes Tips app."
+    },
+    {
+      "package_name": "com.vivo.feedback",
+      "label": "Vivo Feedback",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes Feedback app."
+    },
+    {
+      "package_name": "com.vivo.easyshare",
+      "label": "Vivo EasyShare",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes EasyShare; Google Quick Share continues working."
+    },
+    {
+      "package_name": "com.vivo.share",
+      "label": "Vivo Share",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes Vivo Share service; Google Quick Share unaffected."
+    },
+    {
+      "package_name": "com.vivo.share.overlay",
+      "label": "Vivo Share Overlay",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "None."
+    },
+    {
+      "package_name": "com.vivo.game",
+      "label": "Vivo Game Center",
+      "category": "OEM Store Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes Game Center store (does not remove Ultra Game Mode)."
+    },
+    {
+      "package_name": "com.vivo.desktopstickers",
+      "label": "Desktop Stickers",
+      "category": "OEM Widget",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes sticker widgets."
+    },
+    {
+      "package_name": "com.vivo.livewallpaper.plant",
+      "label": "Plant Live Wallpaper",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes animated plant wallpaper."
+    },
+    {
+      "package_name": "com.vivo.musicwidgetmix",
+      "label": "Music Widget Mix",
+      "category": "OEM Widget",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes Vivo Music widget."
+    },
+    {
+      "package_name": "com.vivo.musicmixcard",
+      "label": "Music Mix Card",
+      "category": "OEM Widget",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes Vivo Music card."
+    },
+    {
+      "package_name": "com.yozo.vivo.office",
+      "label": "Yozo Office",
+      "category": "OEM Preinstall",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes preinstalled Yozo Office viewer."
+    },
+    {
+      "package_name": "com.yozo.vivo.office.overlay",
+      "label": "Yozo Office Overlay",
+      "category": "OEM Preinstall",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "None."
+    },
+    {
+      "package_name": "com.vivo.smartoffice",
+      "label": "Vivo Smart Office",
+      "category": "OEM Preinstall",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes Vivo Smart Office suite."
+    },
+    {
+      "package_name": "com.vivo.smartoffice.overlay",
+      "label": "Vivo Smart Office Overlay",
+      "category": "OEM Preinstall",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "None."
+    },
+    {
+      "package_name": "com.vivo.unionpay",
+      "label": "UnionPay Plugin",
+      "category": "Regional Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Safe outside China; Indian UPI apps are unaffected."
+    },
+    {
+      "package_name": "com.bbk.cloud.overlay",
+      "label": "Vivo Cloud Overlay",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "None."
+    },
+    {
+      "package_name": "com.vivo.hybrid",
+      "label": "Quick Apps Engine",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes Vivo Quick Apps mini-program runtime."
+    },
+    {
+      "package_name": "com.vivo.hiboard",
+      "label": "Jovi Smart Scene (-1 Screen)",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes leftmost Jovi feed panel."
+    },
+    {
+      "package_name": "com.vivo.globalsearch",
+      "label": "Vivo Global Search",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes swipe-down home search indexer."
+    },
+    {
+      "package_name": "com.vivo.wallet",
+      "label": "Vivo Wallet",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes Vivo Wallet; Google Wallet and UPI apps unaffected."
+    },
+    {
+      "package_name": "com.vivo.health",
+      "label": "Vivo Health",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Keep only if using a Vivo smartwatch."
+    },
+    {
+      "package_name": "com.vivo.vivokaraoke",
+      "label": "Vivo Karaoke",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes built-in KTV app."
+    },
+    {
+      "package_name": "com.vivo.countdownwidget",
+      "label": "Countdown Widget",
+      "category": "OEM Widget",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes countdown home widget."
+    },
+    {
+      "package_name": "com.vivo.widget.cleanspeed",
+      "label": "Clean Speed Widget",
+      "category": "OEM Widget",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes RAM cleaner desktop widget."
+    },
+    {
+      "package_name": "com.vivo.widget.gallery",
+      "label": "Gallery Widget",
+      "category": "OEM Widget",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes Gallery desktop widget (Gallery app unaffected)."
+    },
+    {
+      "package_name": "com.vivo.doubletimezoneclock",
+      "label": "Dual Timezone Clock Widget",
+      "category": "OEM Widget",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes dual clock widget (main Clock app unaffected)."
+    },
+    {
+      "package_name": "com.vivo.card",
+      "label": "OriginOS SuperCard",
+      "category": "OEM Widget",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes OriginOS atomic card widget service."
+    },
+    {
+      "package_name": "com.vivo.email",
+      "label": "Vivo Email",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes stock email client (Gmail/Outlook unaffected)."
+    },
+    {
+      "package_name": "com.vivo.space",
+      "label": "Vivo Space",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes Vivo community hub."
+    },
+    {
+      "package_name": "com.vivo.translator",
+      "label": "Vivo Translator",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes stock translator."
+    },
+    {
+      "package_name": "com.vivo.childrenmode",
+      "label": "Kids Mode",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes built-in Kids Mode."
+    },
+    {
+      "package_name": "com.vivo.website",
+      "label": "Vivo Website Shortcut",
+      "category": "OEM Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Removes Vivo web portal shortcut."
+    },
+    {
+      "package_name": "com.android.egg",
+      "label": "Android Easter Egg",
+      "category": "System Stub",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "None."
+    },
+    {
+      "package_name": "com.android.bookmarkprovider",
+      "label": "Bookmark Provider",
+      "category": "System Stub",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "None; Chrome bookmarks unaffected."
+    },
+    {
+      "package_name": "com.android.providers.partnerbookmarks",
+      "label": "Partner Bookmarks",
+      "category": "System Stub",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "None."
+    },
+    {
+      "package_name": "com.android.email.partnerprovider",
+      "label": "Email Partner Provider",
+      "category": "System Stub",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "None."
+    },
+    {
+      "package_name": "com.google.android.feedback",
+      "label": "Google Market Feedback",
+      "category": "Telemetry",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "None."
+    },
+    {
+      "package_name": "com.google.mainline.telemetry",
+      "label": "Google Mainline Telemetry",
+      "category": "Telemetry",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Disables Mainline telemetry metrics."
+    },
+    {
+      "package_name": "com.google.android.ondevicepersonalization.services",
+      "label": "On-Device Personalization",
+      "category": "Telemetry / Ad ML",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Disables on-device ad/ML personalization; Play Integrity unaffected."
+    },
+    {
+      "package_name": "com.google.android.federatedcompute",
+      "label": "Federated Compute",
+      "category": "Telemetry / Ad ML",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "Stops background federated ML training."
+    },
+    {
+      "package_name": "com.google.android.printservice.recommendation",
+      "label": "Print Service Recommendation",
+      "category": "System Stub",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "pm_uninstall_user_0",
+      "known_side_effects": "System print spooler remains functional."
+    },
+    {
+      "package_name": "com.vivo.magazine",
+      "label": "Lockscreen Magazine",
+      "category": "OEM Ad Bloat",
+      "typical_ram_mb": 48,
+      "safety_tier": "SAFE",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "tier2_disable_and_suspend",
+      "known_side_effects": "Removes rotating lockscreen ad wallpapers."
+    },
+    {
+      "package_name": "com.vivo.timerwidget",
+      "label": "Lockscreen Timer Widget",
+      "category": "OEM Widget",
+      "typical_ram_mb": 82,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "tier2_disable_only",
+      "known_side_effects": "Removes lockscreen timer widget; standard Clock alarms unaffected."
+    },
+    {
+      "package_name": "com.qualcomm.qti.devicestatisticsservice",
+      "label": "Qualcomm Device Statistics",
+      "category": "Telemetry",
+      "typical_ram_mb": null,
+      "safety_tier": "SAFE",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "tier2_disable_only",
+      "known_side_effects": "Stops Qualcomm hardware stats telemetry."
+    },
+    {
+      "package_name": "com.google.android.as",
+      "label": "Android System Intelligence",
+      "category": "AI / Personalization",
+      "typical_ram_mb": 56,
+      "safety_tier": "CAUTION",
+      "presets": ["aggressive_4gb"],
+      "recommended_action": "tier2_disable_only",
+      "known_side_effects": "Disables Live Caption and Smart Reply; Play Services & Play Integrity unaffected."
+    },
+    {
+      "package_name": "com.google.android.googlequicksearchbox",
+      "label": "Google App (Search & Voice Match)",
+      "category": "Google AI Bloat",
+      "typical_ram_mb": 539,
+      "safety_tier": "CAUTION",
+      "presets": ["aggressive_4gb"],
+      "recommended_action": "tier2_disable_only",
+      "known_side_effects": "Disables 'Hey Google', Discover feed, and Google Search widget; Chrome & Maps unaffected."
+    },
+    {
+      "package_name": "com.google.android.projection.gearhead",
+      "label": "Android Auto",
+      "category": "Optional Utility",
+      "typical_ram_mb": 107,
+      "safety_tier": "CAUTION",
+      "presets": ["aggressive_4gb"],
+      "recommended_action": "tier2_disable_only",
+      "known_side_effects": "Disables Android Auto car head-unit projection."
+    },
+    {
+      "package_name": "com.vivo.appstore",
+      "label": "Vivo V-Appstore",
+      "category": "OEM Locked Store",
+      "typical_ram_mb": null,
+      "safety_tier": "OEM_LOCKED_CHOKE_ONLY",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "tier3_choke_plus_applinks",
+      "known_side_effects": "Stops V-Appstore background promo spam & wake locks; Google Play Store unaffected."
+    },
+    {
+      "package_name": "com.bbk.appstore",
+      "label": "BBK V-Appstore (Legacy)",
+      "category": "OEM Locked Store",
+      "typical_ram_mb": null,
+      "safety_tier": "OEM_LOCKED_CHOKE_ONLY",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "tier3_choke_plus_applinks",
+      "known_side_effects": "Stops legacy V-Appstore background activity."
+    },
+    {
+      "package_name": "com.iqoo.website",
+      "label": "iQOO Website Portal",
+      "category": "OEM Locked Bloat",
+      "typical_ram_mb": null,
+      "safety_tier": "OEM_LOCKED_CHOKE_ONLY",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "tier3_choke_plus_applinks",
+      "known_side_effects": "Blocks iQOO portal link wakeups."
+    },
+    {
+      "package_name": "com.vivo.pushservice",
+      "label": "Vivo Push Service",
+      "category": "OEM Locked Push",
+      "typical_ram_mb": 60,
+      "safety_tier": "OEM_LOCKED_CHOKE_ONLY",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "tier3_choke_no_fgs_loop",
+      "known_side_effects": "Blocks background wake locks for Vivo-native apps; FCM (WhatsApp/UPI) unaffected."
+    },
+    {
+      "package_name": "com.bbk.iqoo.logsystem",
+      "label": "iQOO Log System",
+      "category": "OEM Locked Telemetry",
+      "typical_ram_mb": 46,
+      "safety_tier": "OEM_LOCKED_CHOKE_ONLY",
+      "presets": ["safe_light", "balanced", "aggressive_4gb"],
+      "recommended_action": "tier3_choke_plus_telemetry",
+      "known_side_effects": "Stops diagnostic logging & usage stats polling."
+    },
+    {
+      "package_name": "com.vivo.cardstore",
+      "label": "Vivo Card Store",
+      "category": "OEM Locked Widget Store",
+      "typical_ram_mb": null,
+      "safety_tier": "OEM_LOCKED_CHOKE_ONLY",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "tier3_choke_plus_applinks",
+      "known_side_effects": "Stops card store background fetches; third-party widgets unaffected."
+    },
+    {
+      "package_name": "com.bbk.cloud",
+      "label": "Vivo Cloud",
+      "category": "OEM Locked Cloud",
+      "typical_ram_mb": null,
+      "safety_tier": "OEM_LOCKED_CHOKE_ONLY",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "tier3_choke",
+      "known_side_effects": "Stops Vivo Cloud background sync; Google Drive backup unaffected."
+    },
+    {
+      "package_name": "com.vivo.upnpserver",
+      "label": "Vivo UPnP Server",
+      "category": "OEM Locked Casting",
+      "typical_ram_mb": null,
+      "safety_tier": "OEM_LOCKED_CHOKE_ONLY",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "tier3_choke",
+      "known_side_effects": "Stops local DLNA server; Chromecast unaffected."
+    },
+    {
+      "package_name": "com.vivo.floatingball",
+      "label": "Easy Touch Floating Ball",
+      "category": "OEM Locked Utility",
+      "typical_ram_mb": null,
+      "safety_tier": "OEM_LOCKED_CHOKE_ONLY",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "tier3_choke",
+      "known_side_effects": "Skip if you actively use the Easy Touch floating ball."
+    },
+    {
+      "package_name": "com.vivo.ai.agent",
+      "label": "Vivo GPT Agent",
+      "category": "OEM Locked AI",
+      "typical_ram_mb": null,
+      "safety_tier": "OEM_LOCKED_CHOKE_ONLY",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "tier3_choke",
+      "known_side_effects": "Restricts Vivo built-in AI agent background activity."
+    },
+    {
+      "package_name": "com.vivo.gallery.aiservice",
+      "label": "Gallery AI Indexing",
+      "category": "OEM AI Daemon",
+      "typical_ram_mb": 143,
+      "safety_tier": "CAUTION",
+      "presets": ["balanced", "aggressive_4gb"],
+      "recommended_action": "light_choke_only",
+      "known_side_effects": "Defers background photo AI indexing until Gallery is opened."
+    },
+    {
+      "package_name": "com.vivo.gamecube",
+      "label": "Ultra Game Mode",
+      "category": "OEM Gaming",
+      "typical_ram_mb": 51,
+      "safety_tier": "CAUTION",
+      "presets": [],
+      "recommended_action": "optional_manual_only",
+      "known_side_effects": "Only safe if no mobile games are played on the device."
+    },
+    {
+      "package_name": "com.vivo.gamewatch",
+      "label": "Game Watch Overlay",
+      "category": "OEM Gaming",
+      "typical_ram_mb": 50,
+      "safety_tier": "CAUTION",
+      "presets": [],
+      "recommended_action": "optional_manual_only",
+      "known_side_effects": "Only safe if no mobile games are played on the device."
+    }
+  ]
+}
